@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CGU — NurHealth</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--gold:#D4AF37;--gold-dim:rgba(212,175,55,0.15);--bg:#0a0e1a;--bg2:#0f1526;--text:rgba(255,255,255,0.85);--text-dim:rgba(255,255,255,0.45);--border:rgba(212,175,55,0.2);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;font-weight:300;line-height:1.8;min-height:100vh;}
+  .hdr{background:linear-gradient(135deg,#0a0e1a,#0f1a2e);border-bottom:1px solid var(--border);padding:24px 20px;text-align:center;position:sticky;top:0;z-index:100;backdrop-filter:blur(10px);}
+  .hdr-logo{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:4px;}
+  .hdr-logo span{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--gold);}
+  .hdr-sub{font-size:11px;color:var(--text-dim);letter-spacing:2px;text-transform:uppercase;}
+  .back-btn{position:absolute;left:16px;top:50%;transform:translateY(-50%);background:var(--gold-dim);border:1px solid var(--border);color:var(--gold);padding:6px 14px;border-radius:20px;font-size:12px;text-decoration:none;cursor:pointer;}
+  .container{max-width:760px;margin:0 auto;padding:40px 20px 80px;}
+  .hero{text-align:center;padding:40px 0 50px;border-bottom:1px solid var(--border);margin-bottom:40px;}
+  .hero-icon{font-size:48px;margin-bottom:16px;}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:700;color:var(--gold);margin-bottom:8px;}
+  .hero p{color:var(--text-dim);font-size:13px;}
+  .badge{display:inline-block;background:var(--gold-dim);border:1px solid var(--border);color:var(--gold);padding:4px 14px;border-radius:20px;font-size:11px;letter-spacing:1px;margin-top:12px;}
+  .section{margin-bottom:36px;padding:24px;background:var(--bg2);border:1px solid var(--border);border-radius:16px;}
+  .section-num{font-size:11px;color:var(--gold);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;opacity:0.7;}
+  .section h2{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--gold);margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--border);}
+  .section p{font-size:14px;color:var(--text);margin-bottom:12px;}
+  .section ul{padding-left:20px;margin-bottom:12px;}
+  .section ul li{font-size:14px;color:var(--text);margin-bottom:6px;padding-left:4px;}
+  .section ul li::marker{color:var(--gold);}
+  .important{background:rgba(212,175,55,0.08);border-left:3px solid var(--gold);padding:12px 16px;border-radius:0 8px 8px 0;margin:12px 0;font-size:13px;color:rgba(255,255,255,0.7);}
+  .warning{background:rgba(220,50,50,0.08);border-left:3px solid rgba(220,50,50,0.6);padding:12px 16px;border-radius:0 8px 8px 0;margin:12px 0;font-size:13px;color:rgba(255,200,200,0.8);}
+  .contact-box{background:linear-gradient(135deg,rgba(212,175,55,0.1),rgba(212,175,55,0.03));border:1px solid var(--border);border-radius:16px;padding:24px;text-align:center;margin-top:40px;}
+  .contact-box h3{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--gold);margin-bottom:8px;}
+  .contact-box p{font-size:13px;color:var(--text-dim);}
+  .contact-box a{color:var(--gold);text-decoration:none;}
+  .accept-box{background:linear-gradient(135deg,rgba(212,175,55,0.12),rgba(212,175,55,0.04));border:2px solid var(--gold);border-radius:16px;padding:24px;text-align:center;margin:32px 0;}
+  .accept-box p{font-size:13px;color:var(--text-dim);margin-bottom:12px;}
+  .accept-box strong{color:var(--gold);}
+  .doc-nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:40px;}
+  .doc-nav a{background:var(--gold-dim);border:1px solid var(--border);color:var(--gold);padding:8px 18px;border-radius:20px;font-size:12px;text-decoration:none;transition:all 0.2s;}
+  .doc-nav a:hover{background:rgba(212,175,55,0.3);}
+  .doc-nav a.active{background:var(--gold);color:#0a0e1a;font-weight:500;}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <a class="back-btn" onclick="history.back()">← Retour</a>
+  <div class="hdr-logo"><span>NurHealth</span></div>
+  <div class="hdr-sub">Conditions Générales d'Utilisation</div>
+</div>
+
+<div class="container">
+  <div class="hero">
+    <div class="hero-icon">📋</div>
+    <h1>Conditions Générales d'Utilisation</h1>
+    <p>NurHealth — SOCIETE ANY-SERVICE SARL</p>
+    <div class="badge">Version 1.0 — Mai 2026</div>
+  </div>
+
+  <div class="accept-box">
+    <p>En utilisant NurHealth, vous acceptez pleinement et sans réserve les présentes <strong>Conditions Générales d'Utilisation</strong>. Si vous n'acceptez pas ces conditions, veuillez cesser d'utiliser l'application.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 01</div>
+    <h2>Présentation de NurHealth</h2>
+    <p>NurHealth est une application mobile et web développée par <strong>SOCIETE ANY-SERVICE SARL</strong> (Zinder, Niger), conçue pour servir les communautés musulmanes, principalement au Niger et dans la région de Zinder.</p>
+    <p>NurHealth propose les services suivants :</p>
+    <ul>
+      <li>🕌 Heures de prière quotidiennes calculées localement</li>
+      <li>📚 Bibliothèque islamique multilingue (Français, Anglais, Haoussa, Arabe)</li>
+      <li>🏥 Consultations médicales et informations de santé</li>
+      <li>❤️ Plateforme de dons caritatifs</li>
+      <li>👶 Section éducative pour enfants</li>
+      <li>🗺️ Suivi GPS pour livreurs (avec consentement)</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 02</div>
+    <h2>Accès et inscription</h2>
+    <p>L'accès à certaines fonctionnalités de NurHealth nécessite la création d'un compte utilisateur.</p>
+    <p>Pour s'inscrire, l'utilisateur doit :</p>
+    <ul>
+      <li>Fournir une adresse email valide et/ou un numéro de téléphone valide</li>
+      <li>Choisir un mot de passe sécurisé</li>
+      <li>Accepter les présentes CGU et la Politique de Confidentialité</li>
+      <li>Avoir au moins <strong>13 ans</strong> (les mineurs doivent avoir l'autorisation parentale)</li>
+    </ul>
+    <p>L'utilisateur est responsable de la confidentialité de ses identifiants de connexion.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 03</div>
+    <h2>Utilisation acceptable</h2>
+    <p>L'utilisateur s'engage à utiliser NurHealth de manière conforme à sa destination et aux valeurs islamiques qui guident l'application.</p>
+    <p>Il est strictement interdit de :</p>
+    <ul>
+      <li>Utiliser l'application à des fins illégales ou frauduleuses</li>
+      <li>Tenter de pirater, d'accéder sans autorisation aux systèmes de NurHealth</li>
+      <li>Diffuser des contenus contraires à l'Islam, offensants ou indécents</li>
+      <li>Usurper l'identité d'un autre utilisateur</li>
+      <li>Utiliser la section médicale comme substitut à une consultation médicale professionnelle</li>
+      <li>Effectuer des dons frauduleux ou tenter de détourner les fonds caritatifs</li>
+    </ul>
+    <div class="warning">⚠️ Tout manquement à ces règles entraînera la suspension immédiate du compte, sans préavis.</div>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 04</div>
+    <h2>Section médicale — Avertissement</h2>
+    <div class="important">🏥 Les informations médicales disponibles sur NurHealth sont fournies à titre purement informatif et éducatif. Elles ne constituent en aucun cas un diagnostic médical, une prescription ou un avis médical professionnel.</div>
+    <p>SOCIETE ANY-SERVICE SARL décline toute responsabilité pour les conséquences liées à l'utilisation des informations médicales de NurHealth. En cas de problème de santé, consultez toujours un médecin qualifié.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 05</div>
+    <h2>Dons et transactions</h2>
+    <p>NurHealth permet d'effectuer des dons caritatifs. En effectuant un don, l'utilisateur accepte que :</p>
+    <ul>
+      <li>Les dons sont volontaires et ne donnent pas droit à un remboursement, sauf erreur technique prouvée</li>
+      <li>SOCIETE ANY-SERVICE SARL s'engage à utiliser les fonds collectés conformément aux objectifs caritatifs annoncés</li>
+      <li>Les transactions sont traitées par des prestataires de paiement sécurisés</li>
+      <li>Un reçu de don peut être fourni sur demande</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 06</div>
+    <h2>Géolocalisation des livreurs</h2>
+    <p>La fonctionnalité de suivi GPS est réservée aux livreurs partenaires de SOCIETE ANY-SERVICE SARL. Son activation est soumise à :</p>
+    <ul>
+      <li>Le consentement explicite et préalable du livreur</li>
+      <li>Une utilisation limitée aux heures de travail actives</li>
+      <li>La possibilité de désactiver le suivi à tout moment</li>
+    </ul>
+    <p>La localisation des livreurs n'est jamais partagée publiquement sans leur consentement.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 07</div>
+    <h2>Propriété intellectuelle</h2>
+    <p>Tout le contenu de NurHealth (code, design, textes, traductions, logos) est protégé par les droits de propriété intellectuelle de SOCIETE ANY-SERVICE SARL.</p>
+    <p>L'utilisateur bénéficie d'un droit d'utilisation personnel, non exclusif et non transférable de NurHealth. Toute reproduction ou exploitation commerciale sans autorisation est interdite.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 08</div>
+    <h2>Modification et résiliation</h2>
+    <p>SOCIETE ANY-SERVICE SARL se réserve le droit de :</p>
+    <ul>
+      <li>Modifier les présentes CGU à tout moment — les utilisateurs seront informés par notification</li>
+      <li>Suspendre ou supprimer un compte en cas de non-respect des CGU</li>
+      <li>Interrompre temporairement ou définitivement tout ou partie des services de NurHealth</li>
+    </ul>
+    <p>L'utilisateur peut supprimer son compte à tout moment depuis les paramètres de l'application.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 09</div>
+    <h2>Droit applicable et litiges</h2>
+    <p>Les présentes CGU sont soumises au droit de la République du Niger. Tout litige sera soumis aux tribunaux compétents de Zinder, Niger.</p>
+    <p>En cas de litige, une solution amiable sera recherchée en priorité. L'utilisateur peut contacter SOCIETE ANY-SERVICE SARL avant toute action judiciaire.</p>
+  </div>
+
+  <div class="contact-box">
+    <h3>📬 Questions sur les CGU</h3>
+    <p>Pour toute question relative aux présentes conditions :</p>
+    <p style="margin-top:10px"><strong style="color:var(--gold)">SOCIETE ANY-SERVICE SARL</strong><br>
+    Zinder, République du Niger<br>
+    <a href="mailto:contact@nurhealth.app">contact@nurhealth.app</a></p>
+  </div>
+
+  <div class="doc-nav">
+    <a href="privacy.html">🔒 Confidentialité</a>
+    <a href="legal.html">⚖️ Mentions Légales</a>
+    <a class="active" href="cgu.html">📋 CGU</a>
+    <a href="index.html">🏠 Accueil</a>
+  </div>
+</div>
+</body>
+</html>

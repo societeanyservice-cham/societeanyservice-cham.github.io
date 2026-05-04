@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mentions Légales — NurHealth</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--gold:#D4AF37;--gold-dim:rgba(212,175,55,0.15);--bg:#0a0e1a;--bg2:#0f1526;--text:rgba(255,255,255,0.85);--text-dim:rgba(255,255,255,0.45);--border:rgba(212,175,55,0.2);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;font-weight:300;line-height:1.8;min-height:100vh;}
+  .hdr{background:linear-gradient(135deg,#0a0e1a,#0f1a2e);border-bottom:1px solid var(--border);padding:24px 20px;text-align:center;position:sticky;top:0;z-index:100;backdrop-filter:blur(10px);}
+  .hdr-logo{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:4px;}
+  .hdr-logo span{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--gold);}
+  .hdr-sub{font-size:11px;color:var(--text-dim);letter-spacing:2px;text-transform:uppercase;}
+  .back-btn{position:absolute;left:16px;top:50%;transform:translateY(-50%);background:var(--gold-dim);border:1px solid var(--border);color:var(--gold);padding:6px 14px;border-radius:20px;font-size:12px;text-decoration:none;cursor:pointer;}
+  .container{max-width:760px;margin:0 auto;padding:40px 20px 80px;}
+  .hero{text-align:center;padding:40px 0 50px;border-bottom:1px solid var(--border);margin-bottom:40px;}
+  .hero-icon{font-size:48px;margin-bottom:16px;}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:700;color:var(--gold);margin-bottom:8px;}
+  .hero p{color:var(--text-dim);font-size:13px;}
+  .badge{display:inline-block;background:var(--gold-dim);border:1px solid var(--border);color:var(--gold);padding:4px 14px;border-radius:20px;font-size:11px;letter-spacing:1px;margin-top:12px;}
+  .section{margin-bottom:36px;padding:24px;background:var(--bg2);border:1px solid var(--border);border-radius:16px;}
+  .section-num{font-size:11px;color:var(--gold);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;opacity:0.7;}
+  .section h2{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--gold);margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--border);}
+  .section p{font-size:14px;color:var(--text);margin-bottom:12px;}
+  .section ul{padding-left:20px;margin-bottom:12px;}
+  .section ul li{font-size:14px;color:var(--text);margin-bottom:6px;padding-left:4px;}
+  .section ul li::marker{color:var(--gold);}
+  .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px;}
+  .info-card{background:rgba(212,175,55,0.06);border:1px solid var(--border);border-radius:10px;padding:14px;}
+  .info-card .label{font-size:10px;color:var(--gold);letter-spacing:1px;text-transform:uppercase;margin-bottom:4px;}
+  .info-card .value{font-size:13px;color:var(--text);}
+  .important{background:rgba(212,175,55,0.08);border-left:3px solid var(--gold);padding:12px 16px;border-radius:0 8px 8px 0;margin:12px 0;font-size:13px;color:rgba(255,255,255,0.7);}
+  .contact-box{background:linear-gradient(135deg,rgba(212,175,55,0.1),rgba(212,175,55,0.03));border:1px solid var(--border);border-radius:16px;padding:24px;text-align:center;margin-top:40px;}
+  .contact-box h3{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--gold);margin-bottom:8px;}
+  .contact-box p{font-size:13px;color:var(--text-dim);}
+  .contact-box a{color:var(--gold);text-decoration:none;}
+  .doc-nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:40px;}
+  .doc-nav a{background:var(--gold-dim);border:1px solid var(--border);color:var(--gold);padding:8px 18px;border-radius:20px;font-size:12px;text-decoration:none;transition:all 0.2s;}
+  .doc-nav a:hover{background:rgba(212,175,55,0.3);}
+  .doc-nav a.active{background:var(--gold);color:#0a0e1a;font-weight:500;}
+  @media(max-width:480px){.info-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <a class="back-btn" onclick="history.back()">← Retour</a>
+  <div class="hdr-logo"><span>NurHealth</span></div>
+  <div class="hdr-sub">Mentions Légales</div>
+</div>
+
+<div class="container">
+  <div class="hero">
+    <div class="hero-icon">⚖️</div>
+    <h1>Mentions Légales</h1>
+    <p>Informations légales de SOCIETE ANY-SERVICE SARL</p>
+    <div class="badge">Mis à jour : Mai 2026</div>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 01</div>
+    <h2>Éditeur de l'application</h2>
+    <div class="info-grid">
+      <div class="info-card"><div class="label">Raison sociale</div><div class="value">SOCIETE ANY-SERVICE SARL</div></div>
+      <div class="info-card"><div class="label">Forme juridique</div><div class="value">SARL (Société à Responsabilité Limitée)</div></div>
+      <div class="info-card"><div class="label">Siège social</div><div class="value">Zinder, République du Niger</div></div>
+      <div class="info-card"><div class="label">Pays</div><div class="value">🇳🇪 Niger</div></div>
+      <div class="info-card"><div class="label">Application</div><div class="value">NurHealth — نور الصحة والإيمان</div></div>
+      <div class="info-card"><div class="label">Contact</div><div class="value">contact@nurhealth.app</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 02</div>
+    <h2>Hébergement</h2>
+    <p>Le site web de NurHealth est hébergé par :</p>
+    <div class="info-grid">
+      <div class="info-card"><div class="label">Hébergeur</div><div class="value">GitHub, Inc.</div></div>
+      <div class="info-card"><div class="label">Service</div><div class="value">GitHub Pages</div></div>
+      <div class="info-card"><div class="label">Adresse</div><div class="value">88 Colin P Kelly Jr St, San Francisco, CA 94107, USA</div></div>
+      <div class="info-card"><div class="label">Site</div><div class="value">github.com</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 03</div>
+    <h2>Propriété intellectuelle</h2>
+    <p>L'ensemble des contenus présents sur NurHealth (textes, images, logos, icônes, sons, code source, design) sont la propriété exclusive de <strong>SOCIETE ANY-SERVICE SARL</strong> ou font l'objet d'une licence d'utilisation accordée à la société.</p>
+    <p>Toute reproduction, représentation, modification, publication ou adaptation de tout ou partie des éléments de NurHealth, quel que soit le moyen ou le procédé utilisé, est interdite sans l'autorisation écrite préalable de SOCIETE ANY-SERVICE SARL.</p>
+    <div class="important">📚 La bibliothèque islamique intégrée à NurHealth contient des textes issus de sources libres de droits ou utilisés avec autorisation. Toute reproduction à des fins commerciales est interdite.</div>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 04</div>
+    <h2>Responsabilité</h2>
+    <p>SOCIETE ANY-SERVICE SARL s'efforce de fournir des informations exactes et à jour sur NurHealth. Cependant, la société ne peut garantir l'exactitude, la complétude ou l'actualité des informations diffusées.</p>
+    <p>En particulier :</p>
+    <ul>
+      <li>Les <strong>heures de prière</strong> sont calculées algorithmiquement et peuvent varier légèrement selon les sources officielles locales</li>
+      <li>Les <strong>informations médicales</strong> de NurHealth sont à titre informatif uniquement et ne remplacent pas l'avis d'un professionnel de santé</li>
+      <li>Les <strong>dons</strong> sont traités par des prestataires tiers et SOCIETE ANY-SERVICE SARL ne peut être tenue responsable de dysfonctionnements techniques externes</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 05</div>
+    <h2>Droit applicable</h2>
+    <p>Les présentes mentions légales sont régies par le droit nigérien. En cas de litige, les tribunaux compétents de Zinder, Niger seront seuls compétents.</p>
+    <p>NurHealth est également conforme aux bonnes pratiques internationales en matière de protection des données personnelles.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">Article 06</div>
+    <h2>Cookies et traceurs</h2>
+    <p>NurHealth utilise des technologies de stockage local (localStorage, Service Worker) uniquement pour :</p>
+    <ul>
+      <li>Mémoriser vos préférences de langue</li>
+      <li>Permettre le fonctionnement hors ligne de l'application (cache PWA)</li>
+      <li>Sauvegarder localement vos paramètres d'utilisation</li>
+    </ul>
+    <p>Aucun cookie publicitaire ou de tracking tiers n'est utilisé sur NurHealth.</p>
+  </div>
+
+  <div class="contact-box">
+    <h3>📬 Contact légal</h3>
+    <p>Pour toute question d'ordre juridique :</p>
+    <p style="margin-top:10px"><strong style="color:var(--gold)">SOCIETE ANY-SERVICE SARL</strong><br>
+    Zinder, République du Niger<br>
+    <a href="mailto:contact@nurhealth.app">contact@nurhealth.app</a></p>
+  </div>
+
+  <div class="doc-nav">
+    <a href="privacy.html">🔒 Confidentialité</a>
+    <a class="active" href="legal.html">⚖️ Mentions Légales</a>
+    <a href="cgu.html">📋 CGU</a>
+    <a href="index.html">🏠 Accueil</a>
+  </div>
+</div>
+</body>
+</html>

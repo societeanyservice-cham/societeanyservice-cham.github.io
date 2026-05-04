@@ -1,0 +1,41 @@
+{
+  "name": "NurHealth — Light of Health & Faith",
+  "short_name": "NurHealth",
+  "description": "Islamic lifestyle app with prayer times, library, kids science, and charity — نور الصحة والإيمان",
+  "start_url": "./nurhealth-3.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a1628",
+  "theme_color": "#c9a84c",
+  "lang": "en",
+  "categories": ["lifestyle", "education", "health"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Prayer Times",
+      "short_name": "Prayer",
+      "url": "./nurhealth-3.html#prayer",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Donate",
+      "short_name": "Donate",
+      "url": "./nurhealth-3.html#donate",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
